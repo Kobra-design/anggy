@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#f97316'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-gray-800 scroll-smooth">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed w-full bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+    <h1 class="text-2xl font-bold text-primary">MyPortfolio</h1>
+    <nav class="hidden md:flex space-x-6 font-medium">
+      <a href="#home" class="hover:text-primary">Home</a>
+      <a href="#about" class="hover:text-primary">About</a>
+      <a href="#services" class="hover:text-primary">Services</a>
+      <a href="#projects" class="hover:text-primary">Project</a>
+      <a href="#pricing" class="hover:text-primary">Pricing</a>
+      <a href="#contact" class="hover:text-primary">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="h-screen bg-cover bg-center flex items-center"
+style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');">
+  <div class="bg-black/60 w-full h-full flex items-center">
+    <div class="max-w-7xl mx-auto px-6 text-white">
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">
+        Build Digital Experience
+      </h2>
+      <p class="max-w-xl mb-6 text-lg">
+        Kami membantu membangun website & aplikasi modern, cepat, dan profesional.
+      </p>
+      <a href="#contact" class="bg-primary px-6 py-3 rounded text-white font-semibold hover:bg-orange-600">
+        Hubungi Kami
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+         class="rounded-lg shadow">
+    <div>
+      <h3 class="text-3xl font-bold mb-4 text-primary">Tentang Kami</h3>
+      <p class="mb-4">
+        Kami adalah tim profesional yang berfokus pada pengembangan web modern,
+        desain UI/UX, dan solusi digital inovatif.
+      </p>
+      <p>
+        Dengan pengalaman bertahun-tahun, kami siap membantu bisnis Anda tumbuh secara digital.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="py-20">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-primary">Services</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-6 bg-white shadow rounded">
+        <h4 class="text-xl font-semibold mb-2">Web Development</h4>
+        <p>Membangun website modern & responsif.</p>
+      </div>
+      <div class="p-6 bg-white shadow rounded">
+        <h4 class="text-xl font-semibold mb-2">UI/UX Design</h4>
+        <p>Desain profesional yang user-friendly.</p>
+      </div>
+      <div class="p-6 bg-white shadow rounded">
+        <h4 class="text-xl font-semibold mb-2">Mobile App</h4>
+        <p>Aplikasi Android & iOS berkualitas tinggi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="py-20 bg-primary text-white">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-10">Features</h3>
+    <div class="grid md:grid-cols-4 gap-6">
+      <div>⚡ Cepat</div>
+      <div>🔒 Aman</div>
+      <div>📱 Responsif</div>
+      <div>🎨 Modern</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="py-20">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-primary">Projects</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" class="rounded shadow">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="rounded shadow">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" class="rounded shadow">
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section id="team" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-primary">Team</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div>
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="mx-auto rounded-full mb-4">
+        <h4 class="font-semibold">John Doe</h4>
+        <p>Developer</p>
+      </div>
+      <div>
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="mx-auto rounded-full mb-4">
+        <h4 class="font-semibold">Jane Smith</h4>
+        <p>Designer</p>
+      </div>
+      <div>
+        <img src="https://randomuser.me/api/portraits/men/45.jpg" class="mx-auto rounded-full mb-4">
+        <h4 class="font-semibold">Michael</h4>
+        <p>Project Manager</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing" class="py-20">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-primary">Pricing</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-6 border rounded">
+        <h4 class="text-xl font-semibold mb-2">Basic</h4>
+        <p class="text-3xl font-bold text-primary">$99</p>
+      </div>
+      <div class="p-6 border rounded bg-primary text-white">
+        <h4 class="text-xl font-semibold mb-2">Pro</h4>
+        <p class="text-3xl font-bold">$199</p>
+      </div>
+      <div class="p-6 border rounded">
+        <h4 class="text-xl font-semibold mb-2">Enterprise</h4>
+        <p class="text-3xl font-bold text-primary">$299</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIAL ================= -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-8 text-primary">Testimonials</h3>
+    <p class="italic">"Pelayanan sangat profesional dan cepat."</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h3 class="text-3xl font-bold mb-8 text-primary text-center">FAQ</h3>
+    <p><strong>Q:</strong> Apakah bisa custom?</p>
+    <p><strong>A:</strong> Ya, sangat bisa.</p>
+  </div>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section id="blog" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-primary">Blog</h3>
+    <p>Artikel terbaru seputar teknologi & bisnis.</p>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-20">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-8 text-primary">Contact</h3>
+    <input type="text" placeholder="Nama" class="w-full mb-4 p-3 border rounded">
+    <input type="email" placeholder="Email" class="w-full mb-4 p-3 border rounded">
+    <textarea placeholder="Pesan" class="w-full mb-4 p-3 border rounded"></textarea>
+    <button class="bg-primary px-6 py-3 text-white rounded">Kirim</button>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 text-white text-center py-6">
+  © 2025 MyPortfolio. All rights reserved.
+</footer>
+
+<!-- ================= SCROLL TO TOP ================= -->
+<button id="toTop"
+  class="hidden fixed bottom-6 right-6 bg-primary text-white px-4 py-2 rounded-full shadow-lg">
+  ↑
+</button>
+
+<script>
+  const btn = document.getElementById('toTop');
+
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('hidden', window.scrollY < 300);
+  });
+
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+</body>
+</html>
